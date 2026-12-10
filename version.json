@@ -1,5 +1,5 @@
 {
-    "version":  "1.17.169",
+    "version":  "1.17.172",
     "prerelease":  false,
-    "releaseNotes":  "Includes changes from v1.17.164 through v1.17.169.\r\n\r\n### Ticketek\r\n\r\n- Focus Mode can alternate between your selected quantity and one extra ticket after an unsuccessful attempt. The option is off by default and applies to single-admission tickets. Session recovery starts again at your original quantity.\r\n- Focus Mode accepts series ticket links, including the Magic Round 4 Day Pass.\r\n- Review Clipper can copy one day or the entire multi-day pass to your spreadsheet. Column G includes the ticket type and verified category when available.\r\n- Review Clipper can prefill the account email when the confirmation link matches the order\u0027s Customer ID or the saved checkout details match the confirmed order.\r\n- AW is available in the default Card Used list.\r\n\r\n### Ticketmaster\r\n\r\n- The browser tab title shows the visible Queue-it count first, for example `1,956 · Queue-it`. Enable **Timer in tab title** to see it."
+    "releaseNotes":  "### AXS Australia\r\n\r\n- Ignore fee rows when reading ticket price and quantity from the checkout summary.\r\n- Capture event, date, venue, ticket category, section, row, seats, quantity and order total from the AXS ticket review page."
 }
